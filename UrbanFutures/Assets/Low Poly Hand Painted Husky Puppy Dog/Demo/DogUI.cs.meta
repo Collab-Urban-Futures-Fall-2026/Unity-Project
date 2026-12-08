@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: b0eaa9f07fbee86479e008bdac72c41a
+timeCreated: 1499829580
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 95338
+  packageName: Low Poly Hand Painted Puppy Husky
+  packageVersion: 1.0
+  assetPath: Assets/Low Poly Hand Painted Husky Puppy Dog/Demo/DogUI.cs
+  uploadId: 189415
